@@ -1,5 +1,5 @@
-:HL["/demo-estudio-tres-planos/_next/static/chunks/28zjdyssou8l-.css","style"]
-:HL["/demo-estudio-tres-planos/_next/static/chunks/0n8q_e0-8hmo8.css","style"]
+:HL["/demo-estudio-tres-planos/_next/static/chunks/15g9qbrj1_z-c.css","style"]
+:HL["/demo-estudio-tres-planos/_next/static/chunks/1fexg2cjl1_ms.css","style"]
 :HL["/demo-estudio-tres-planos/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/demo-estudio-tres-planos/cliente/marca/logo.png-96.webp","image",{"imageSrcSet":"/demo-estudio-tres-planos/cliente/marca/logo.png-96.webp 1x, /demo-estudio-tres-planos/cliente/marca/logo.png-192.webp 2x"}]
 :HL["/demo-estudio-tres-planos/cliente/fotos/hotel.jpg-1280.webp","image",{"imageSrcSet":"/demo-estudio-tres-planos/cliente/fotos/hotel.jpg-480.webp 480w, /demo-estudio-tres-planos/cliente/fotos/hotel.jpg-800.webp 800w, /demo-estudio-tres-planos/cliente/fotos/hotel.jpg-1280.webp 1280w","imageSizes":"100vw","fetchPriority":"high"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"hotel-con-piscinas","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"proyectos","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(sitio)","h":262240,"c":"$Q2"}]]
-0:{"b":"gJ_QM756AMn_eJkg98NWf","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"xuhfCh1y4juEartmHvrWS","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
