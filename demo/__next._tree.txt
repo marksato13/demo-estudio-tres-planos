@@ -1,0 +1,6 @@
+:HL["/demo-estudio-tres-planos/_next/static/chunks/27y07ts0r2duo.css","style"]
+:HL["/demo-estudio-tres-planos/_next/static/chunks/3py3nu_k516ut.css","style"]
+:HL["/demo-estudio-tres-planos/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"(sitio)","h":96,"c":"$Q2"}]]
+0:{"b":"lyCORJqvUuW52dqNb8Jp0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
