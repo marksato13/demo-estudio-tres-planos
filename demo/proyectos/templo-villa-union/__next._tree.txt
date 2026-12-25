@@ -1,0 +1,10 @@
+:HL["/demo-estudio-tres-planos/_next/static/chunks/051_ei6tb765x.css","style"]
+:HL["/demo-estudio-tres-planos/_next/static/chunks/2zxf4zjlt2mfk.css","style"]
+:HL["/demo-estudio-tres-planos/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demo-estudio-tres-planos/cliente/logo-96.webp","image",{"imageSrcSet":"/demo-estudio-tres-planos/cliente/logo-96.webp 1x, /demo-estudio-tres-planos/cliente/logo-192.webp 2x"}]
+:HL["/demo-estudio-tres-planos/cliente/templo-1280.webp","image",{"imageSrcSet":"/demo-estudio-tres-planos/cliente/templo-480.webp 480w, /demo-estudio-tres-planos/cliente/templo-800.webp 800w, /demo-estudio-tres-planos/cliente/templo-1280.webp 1280w","imageSizes":"100vw","fetchPriority":"high"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"templo-villa-union","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"proyectos","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":"(sitio)","h":262240,"c":"$Q2"}]]
+0:{"b":"Ny4frz5nRwlURekYgHtLD","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
